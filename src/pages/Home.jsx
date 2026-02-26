@@ -1,6 +1,5 @@
 import React from 'react';
 import CarouselHome from '../components/Home/CarouselHome';
-import CardsHome from '../components/Home/CardsHome';
 import ImageTextSection from '../components/Home/ImageTextSection';
 import TrabalheConosco from '../components/Home/TrabalheConosco';
 
@@ -16,9 +15,7 @@ export default function Home() {
         <p className="lead">Referência em qualidade e inovação na criação de frangos</p>
       </div>
 
-      <ImageTextSection />
-
-      <CardsHome />
+      <ImageTextSection />  
 
       <TrabalheConosco />
 
