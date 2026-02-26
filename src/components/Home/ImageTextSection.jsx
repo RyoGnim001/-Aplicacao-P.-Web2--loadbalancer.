@@ -2,7 +2,6 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Container, Row, Col } from 'react-bootstrap';
 
-// Importe as imagens (ajuste os caminhos conforme suas imagens)
 import imagem1 from '../../assets/images/card1.jpg';
 import imagem2 from '../../assets/images/card2.jpg';
 import imagem3 from '../../assets/images/card3.jpg';

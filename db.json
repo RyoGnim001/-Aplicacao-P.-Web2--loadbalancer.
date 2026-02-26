@@ -1,5 +1,15 @@
 {
   "galpoes": [
-    
+    {
+      "nome": "sei la",
+      "qtdFrangos": 5,
+      "qtdComedouros": 5,
+      "qtdBebedouros": 5,
+      "qtdVentiladores": 5,
+      "qtdExaustores": 10,
+      "qtdResponsaveis": 5,
+      "temTermometro": true,
+      "id": 1
+    }
   ]
 }
