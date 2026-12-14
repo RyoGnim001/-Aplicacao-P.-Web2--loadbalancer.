@@ -68,9 +68,6 @@ docker network rm granja-net
 
 Para testar cada nó diretamente, publique temporariamente uma porta diferente por nó, ou consulte `docker logs granja-lb` para ver a alternância no campo `upstream`.
 
-## Publicação no GitHub
-
-O nome solicitado pode ser usado como título do projeto. Como o GitHub não aceita espaços no nome técnico do repositório, use `Aplicacao-P-Web2-loadbalancer` (ou `Aplicacao-P-Web2-loadbalancer`, preservando a grafia sem acentos) ao criá-lo. Depois de criar o repositório, publique a branch atual:
 
 ```bash
 git remote add entrega https://github.com/SEU-USUARIO/Aplicacao-P-Web2-loadbalancer.git
