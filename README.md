@@ -68,10 +68,3 @@ docker network rm granja-net
 
 Para testar cada nó diretamente, publique temporariamente uma porta diferente por nó, ou consulte `docker logs granja-lb` para ver a alternância no campo `upstream`.
 
-
-```bash
-git remote add entrega https://github.com/SEU-USUARIO/Aplicacao-P-Web2-loadbalancer.git
-git push -u entrega master
-```
-
-Compartilhe o endereço do repositório como resposta do exercício.
